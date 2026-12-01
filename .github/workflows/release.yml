@@ -380,7 +380,7 @@ jobs:
       GPG_PASSPHRASE: ${{ secrets.SDM_GPG_PASSPHRASE }}
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           path: parts
       - name: Collect the files and write SHA256SUMS
